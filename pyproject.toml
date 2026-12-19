@@ -19,6 +19,10 @@ dependencies = [
     "wandb>=0.25",
     "ty>=0.0.26",
     "ruff>=0.15.8",
+    "swanlab>=0.10.7",
+    "loguru>=0.8.0",
+    "line-profiler>=5.1.0",
+    "cachetools>=8.0.5",
 ]
 
 [build-system]

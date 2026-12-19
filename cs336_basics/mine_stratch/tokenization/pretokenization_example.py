@@ -31,7 +31,7 @@ def find_chunk_boundaries(
         initial_position = chunk_boundaries[bi]
         file.seek(initial_position)  # Start at boundary guess
         while True:
-            mini_chunk = file.read(mini_chunk_size)  # Read a mini chunk
+            mini_chunk = file.read(mini_chunk_size)  # Read a mini chunk ## 防止读取时内存耗尽！
 
             # If EOF, this boundary should be at the end of the file
             if mini_chunk == b"":
@@ -50,7 +50,7 @@ def find_chunk_boundaries(
 
 
 ## Usage
-with open(..., "rb") as f:
+with open(..., "rb") as f:  
     num_processes = 4
     boundaries = find_chunk_boundaries(f, num_processes, b"<|endoftext|>")
 

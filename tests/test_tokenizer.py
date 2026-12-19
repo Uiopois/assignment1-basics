@@ -75,6 +75,7 @@ def get_tokenizer_from_vocab_merges_path(
 
 
 def test_roundtrip_empty():
+    # 实现  tokenizer.encode() 和.decode()
     tokenizer = get_tokenizer_from_vocab_merges_path(
         vocab_path=VOCAB_PATH,
         merges_path=MERGES_PATH,
